@@ -1,0 +1,27 @@
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  width: 100%;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  background: #0c0c0f;
+}
+
+button {
+  font-family: inherit;
+}
+
+#root {
+  overflow: hidden;
+}
