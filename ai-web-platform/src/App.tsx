@@ -60,7 +60,7 @@ declare global {
 }
 
 const STORAGE_KEY = "friday_chat_history";
-const API_URL = "http://127.0.0.1:8000";
+const API_URL ="https://friday-ai-assistant-2a1s.onrender.com";
 
 function CodeBlock({
   className,
